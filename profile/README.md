@@ -44,6 +44,7 @@ A utility library: small, sharp tools for documentation, terminals, reverse engi
 - **How it works:** Flathead reads trailer data appended to its own file. The trailer can hold binaries, scripts, or plain data. Flathead runs the binaries and scripts like applets, straight from itself.
 - **Busybox:** A first-class embed. Flathead maps every busybox applet to a subcommand. It also runs the matching applet when invoked through a symlink named after one.
 - **Main use case:** Push one file to a VPS to set up an application or system without the local package manager. A bundled script deploys it over plain ssh, with no scp or sftp.
+  - [**flathead-olivetin**](https://github.com/third-party-dev/flathead-olivetin) - [OliveTin](https://www.olivetin.app/) Use Case
 
 ### Analysis & Parsing
 
