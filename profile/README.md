@@ -6,7 +6,7 @@ A utility library: small, sharp tools for documentation, terminals, reverse engi
 
 ### Documentation Publishing
 
-#### docpub
+#### [**docpub**](https://github.com/third-party-dev/docpub)
 *One manifest in, every documentation format out.*
 
 - **What:** A documentation pipeline. A manifest references HTML, Markdown, and code files. docpub renders them as a paged website, a single-page website, PDF, info, or man pages.
