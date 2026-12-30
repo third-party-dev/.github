@@ -9,7 +9,7 @@ A utility library: small, sharp tools for documentation, terminals, reverse engi
 #### [**docpub**](https://github.com/third-party-dev/docpub)
 *One manifest in, every documentation format out.*
 
-- **What:** A documentation pipeline. A manifest references HTML, Markdown, and code files. docpub renders them as a paged website, a single-page website, PDF, info, or man pages.
+- **What:** A documentation pipeline. A manifest references HTML, Markdown, and code files. docpub renders them as a paged website, a single-page website, PDF, info, man pages, or llms-full.txt.
 - **Why:** Pandoc, Typst, and similar tools each cover part of this. None of them did it all while keeping the source content clean and easy for a human to write. docpub does.
 
 ### Terminal & Editor Tooling
